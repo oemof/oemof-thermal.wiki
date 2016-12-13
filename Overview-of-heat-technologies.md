@@ -64,7 +64,7 @@
 
 | Source | Comments |
 | --- | --- |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed specific description. Only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed and specific description. Only available in German. |
 
 ### Representation within oemof
 
@@ -74,7 +74,7 @@
 
 | Source | Comments |
 | --- | --- |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed specific description. Only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed and specific description. Only available in German. |
 
 ### Representation within oemof
 
