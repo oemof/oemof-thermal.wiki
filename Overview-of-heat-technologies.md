@@ -46,9 +46,9 @@ electrode heating rod: @ckaldemeyer
 
 ### Recommended representation within oemof
 
-## Heat pumps (having air/ground as heat source)
+## Heat pumps
 
-@birgits has some experience here
+having air/ground as heat source: @birgits has some experience here
 
 ### Literature on formulations
 
