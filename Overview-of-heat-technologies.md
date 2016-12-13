@@ -84,6 +84,6 @@
 
 | Source | Comments |
 | --- | --- |
-| Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012. | To be evaluated! |
+| Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012. | Simple approach with a semi-continous power variable (P=P_min*y+P_part) and a similar formulation for the linear costs (one segment linearisation) |
 
 ### Representation within oemof
