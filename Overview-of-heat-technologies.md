@@ -6,7 +6,7 @@
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 # Heat storage
 
@@ -16,7 +16,7 @@ atmosperic and higher pressures: @ckaldemeyer
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 ## Downhole heat exchanger heat storages
 
@@ -24,7 +24,7 @@ someone from RLI
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 # Peak load
 
@@ -34,7 +34,7 @@ working with gas: @ckaldemeyer
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 # Power to heat
 
@@ -44,7 +44,7 @@ electrode heating rod: @ckaldemeyer
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 ## Heat pumps
 
@@ -52,7 +52,7 @@ having air/ground as heat source: @birgits has some experience here
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 # Combined heat and power plants
 
@@ -62,7 +62,7 @@ having air/ground as heat source: @birgits has some experience here
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 ## Extraction turbines
 
@@ -70,7 +70,7 @@ having air/ground as heat source: @birgits has some experience here
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
 
 ## Motoric combined heat and power plants
 
@@ -78,4 +78,4 @@ otto-motoric: @ckaldemeyer
 
 ### Literature on formulations
 
-### Recommended representation within oemof
+### Representation within oemof
