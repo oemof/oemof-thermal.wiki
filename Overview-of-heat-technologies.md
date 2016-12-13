@@ -9,7 +9,7 @@
 | Source | Comments |
 | --- | --- |
 | Andreas Christidis, Christoph Koch, Lothar Pottel, George Tsatsaronis, The contribution of heat storage to the profitable operation of combined heat and power plants in liberalized electricity markets, Energy, Volume 41, Issue 1, May 2012, Pages 75-82, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2011.06.048. | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Only available in German. | 
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. | 
 
 #### Some other approach
 
@@ -24,7 +24,7 @@
 | Source | Comments |
 | --- | --- |
 | Andreas Christidis, Christoph Koch, Lothar Pottel, George Tsatsaronis, The contribution of heat storage to the profitable operation of combined heat and power plants in liberalized electricity markets, Energy, Volume 41, Issue 1, May 2012, Pages 75-82, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2011.06.048. | Pressureless storages at 110 °C max. temperature |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. |
 
 ### Representation within oemof
 
@@ -64,7 +64,7 @@
 
 | Source | Comments |
 | --- | --- |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed specific description. Only available in German. |
 
 ### Representation within oemof
 
@@ -74,7 +74,7 @@
 
 | Source | Comments |
 | --- | --- |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed specific description. Only available in German. |
 
 ### Representation within oemof
 
