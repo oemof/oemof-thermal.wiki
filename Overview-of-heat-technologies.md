@@ -6,23 +6,25 @@
 
 # Heat storage
 
-## Water heat storages (atmosperic and higher pressures)
+## Water heat storages
 
-@ckaldemeyer
+atmosperic and higher pressures: @ckaldemeyer
 
-## Downhole heat exchanger heat storages / someone from RLI
+## Downhole heat exchanger heat storages
+
+someone from RLI
 
 # Peak load
 
-## Peak load boilers working with gas, oil, ...
+## Boilers
 
-@ckaldemeyer
+working with gas: @ckaldemeyer
 
 # Power to heat
 
-## (Electrode) heating rods
+## Heating rods
 
-@ckaldemeyer
+electrode heating rod: @ckaldemeyer
 
 ## Heat pumps (having air/ground as heat source)
 
@@ -40,4 +42,4 @@
 
 ## Motoric combined heat and power plants
 
-@ckaldemeyer
+otto-motoric: @ckaldemeyer
