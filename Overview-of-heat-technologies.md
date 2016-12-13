@@ -24,7 +24,7 @@
 | Source | Comments |
 | --- | --- |
 | Andreas Christidis, Christoph Koch, Lothar Pottel, George Tsatsaronis, The contribution of heat storage to the profitable operation of combined heat and power plants in liberalized electricity markets, Energy, Volume 41, Issue 1, May 2012, Pages 75-82, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2011.06.048. | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
-| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. |
+| Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | To be evaluated! |
 
 ### Representation within oemof
 
@@ -81,5 +81,9 @@
 ## Motoric combined heat and power plants
 
 ### Literature on formulations
+
+| Source | Comments |
+| --- | --- |
+| Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012. | To be evaluated! |
 
 ### Representation within oemof
