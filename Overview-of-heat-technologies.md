@@ -1,6 +1,3 @@
-[link](#h1)
-[link](#h2)
-
 # Heat sink
 
 ## District heating networks
@@ -17,8 +14,6 @@
 ### Representation within oemof
 
 # Heat storage
-
-My first element <a name="h1"></a>
 
 ## Water heat storages
 
@@ -119,4 +114,7 @@ My first element <a name="h1"></a>
 
 # Bla
 
+[link](#h1)
+[link](#h2)
 My second element <a name="h2"></a>
+My first element <a name="h1"></a>
