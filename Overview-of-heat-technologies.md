@@ -8,7 +8,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [[1]](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
+| [1](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
 | [2](#l2) | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. | 
 
 ### Representation within oemof
@@ -23,8 +23,8 @@
 
 | Source | Comments |
 | --- | --- |
-| [[1]](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
-| [[2]](#l2) | To be evaluated! |
+| [1](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
+| [2](#l2) | To be evaluated! |
 
 ### Representation within oemof
 
@@ -40,7 +40,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [[3]](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler |
+| [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler |
 
 ### Literature on formulations
 
@@ -74,9 +74,9 @@
 
 | Source | Comments |
 | --- | --- |
-| [[2]](#l2) | Detailed and specific description. Only available in German. |
-| [[3]](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-| [[4]](#l4) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [2](#l2) | Detailed and specific description. Only available in German. |
+| [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [4](#l4) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 
 ### Representation within oemof
 
@@ -86,7 +86,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [[2]](#l2) | Detailed and specific description. Only available in German. |
+| [2](#l2) | Detailed and specific description. Only available in German. |
 
 ### Representation within oemof
 
@@ -96,7 +96,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [[5]](#l5) | Simple approach with a semi-continous power variable (P=P_min*y+P_part) and a similar formulation for the linear costs (one segment linearisation) |
+| [5](#l5) | Simple approach with a semi-continous power variable (P=P_min*y+P_part) and a similar formulation for the linear costs (one segment linearisation) |
 
 ### Representation within oemof
 
@@ -106,7 +106,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [[3]](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 
 ### Representation within oemof
 
