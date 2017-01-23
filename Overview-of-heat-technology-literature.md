@@ -10,7 +10,7 @@
 | --- | --- |
 | [1](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
 | [2](#l2) | Foundation of [1](#l1) that has been published in *Energy*. Far more detailed but only available in German. |
-| [3](#l3) | To be examined | 
+| [3](#l3) | Not explained in detail but directly related to the ambient temperature | 
 
 ### Representation within oemof
 
@@ -26,7 +26,7 @@
 | --- | --- |
 | [1](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
 | [2](#l2) | To be evaluated! |
-| [3](#l3) | Very simple and possibly not correct since the capacity is given in MWh/h which would refer to a heat flow and not to an amount of energy!? |
+| [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h which would normally refer to a heat flow and not to an amount of energy!? And this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
 
 ### Representation within oemof
 
