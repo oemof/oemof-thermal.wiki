@@ -62,6 +62,16 @@
 
 # Combined heat and power plants
 
+## Gas turbines
+
+### Literature on formulations
+
+| Source | Comments |
+| --- | --- |
+| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+
+### Representation within oemof
+
 ## Back-pressure turbines
 
 ### Literature on formulations
