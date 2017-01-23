@@ -41,7 +41,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler with operating range based on binary operational variables |
+| [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
 
 ### Literature on formulations
 
