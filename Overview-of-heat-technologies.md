@@ -75,8 +75,8 @@
 | Source | Comments |
 | --- | --- |
 | Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed and specific description. Only available in German. |
-| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-| M. H. E. Steck, Entwicklung und Bewertung von Algorithmen zur Einsatzplanerstellung virtueller Kraftwerke. Dissertation. 2013, TU-München | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| M. H. E. Steck, Entwicklung und Bewertung von Algorithmen zur Einsatzplanerstellung virtueller Kraftwerke. Dissertation. 2013, TU-München | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 
 ### Representation within oemof
 
@@ -106,6 +106,6 @@
 
 | Source | Comments |
 | --- | --- |
-| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 
 ### Representation within oemof
