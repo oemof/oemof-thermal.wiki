@@ -26,7 +26,7 @@
 | --- | --- |
 | [1](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
 | [2](#l2) | To be evaluated! |
-| [3](#l3) | It does not get clear and might be wrong since e. g. the capacity is given in MWh/h!? |
+| [3](#l3) | Very simple and possibly not correct since the capacity is given in MWh/h which would refer to a heat flow and not to an amount of energy!? |
 
 ### Representation within oemof
 
