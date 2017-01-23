@@ -62,16 +62,6 @@
 
 # Combined heat and power plants
 
-## Gas turbines
-
-### Literature on formulations
-
-| Source | Comments |
-| --- | --- |
-| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-
-### Representation within oemof
-
 ## Back-pressure turbines
 
 ### Literature on formulations
@@ -101,5 +91,21 @@
 | Source | Comments |
 | --- | --- |
 | Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012. | Simple approach with a semi-continous power variable (P=P_min*y+P_part) and a similar formulation for the linear costs (one segment linearisation) |
+
+### Representation within oemof
+
+## Gas turbines
+
+### Literature on formulations
+
+| Source | Comments |
+| --- | --- |
+| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+
+### Representation within oemof
+
+## Combined cycle gas turbines
+
+### Literature on formulations
 
 ### Representation within oemof
