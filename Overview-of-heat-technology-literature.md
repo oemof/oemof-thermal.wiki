@@ -123,3 +123,5 @@
 <a name="l4">[4]</a> M. H. E. Steck, Entwicklung und Bewertung von Algorithmen zur Einsatzplanerstellung virtueller Kraftwerke. Dissertation. 2013, TU-München
 
 <a name="l5">[5]</a> Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012.
+
+<a name="l6">[6]</a> Erik Dotzauer, 2002, Simple model for prediction of loads in district-heating systems. Applied Energy 73(3):277-284. DOI: 10.1016/S0306-2619(02)00078-8
