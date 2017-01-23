@@ -69,6 +69,7 @@
 | Source | Comments |
 | --- | --- |
 | Christidis, A.; Tsatsaronis, G.; Das ökonomische Potential von Wärmespeichern bei Heizkraftwerken im heutigen Strommarkt, VDI-Berichte Nr. 2157, 2011 | Detailed and specific description. Only available in German. |
+| I. Dimoulkas, M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | - |
 
 ### Representation within oemof
 
