@@ -38,6 +38,10 @@
 
 ## Boilers
 
+| Source | Comments |
+| --- | --- |
+| Dimoulkas and M. Amelin, "Constructing bidding curves for a CHP producer in day-ahead electricity markets," 2014 IEEE International Energy Conference (ENERGYCON), Cavtat, 2014, pp. 487-494. | Simple approach Q_boiler=Q_fuel/eta_boiler |
+
 ### Literature on formulations
 
 ### Representation within oemof
