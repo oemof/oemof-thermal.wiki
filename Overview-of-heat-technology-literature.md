@@ -26,7 +26,7 @@
 | --- | --- |
 | [1](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
 | [2](#l2) | To be evaluated! |
-| [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h which would normally refer to a heat flow and not to an amount of energy!? And this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
+| [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h. It would normally refer to an amount of energy and this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
 
 ### Representation within oemof
 
