@@ -8,8 +8,8 @@
 
 | Source | Comments |
 | --- | --- |
-| [[1]](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
-| [2]](#l2) | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. | 
+| [1](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
+| [2](#l2) | Foundation of the paper that has been published in *Energy*. Far more detailed but only available in German. | 
 
 ### Representation within oemof
 
