@@ -47,6 +47,7 @@
 | --- | --- |
 | [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
 | [9](#l9) | Only load range without efficiency |
+| [10](#l10) | Load range with linear fuel consumption |
 
 ### Literature on formulations
 
