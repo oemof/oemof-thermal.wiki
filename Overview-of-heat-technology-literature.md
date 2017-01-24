@@ -31,6 +31,7 @@
 | [2](#l2) | To be evaluated! |
 | [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h. It would normally refer to an amount of energy and this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
 | [9](#l9) | Classical storage balance including losses per time increment |
+| [8](#l8) | Storage balance constant and filling level depending losses per time increment. Based on the feed mass flow but could be transferred to an exergetic approach. |
 
 ### Representation within oemof
 
@@ -83,8 +84,9 @@
 | Source | Comments |
 | --- | --- |
 | [2](#l2) | Detailed and specific description. Only available in German. |
-| [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-| [4](#l4) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [3](#l3) | Via fixed power a to heat ratio with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [4](#l4) | Via fixed power a to heat ratio with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [8](#l8) | Via fixed power a to heat ratio with costs linearly depending on the power and heat production |
 
 ### Representation within oemof
 
