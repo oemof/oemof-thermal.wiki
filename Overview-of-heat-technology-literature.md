@@ -28,6 +28,7 @@
 | [1](#l1) | 110 °C max. temperature with additional boilers if the feed flow temperature needs to be higher |
 | [2](#l2) | To be evaluated! |
 | [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h. It would normally refer to an amount of energy and this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
+| [9](#l9) | Classical storage balance including losses per time increment |
 
 ### Representation within oemof
 
@@ -44,6 +45,7 @@
 | Source | Comments |
 | --- | --- |
 | [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
+| [9](#l9) | Only load range without efficiency |
 
 ### Literature on formulations
 
@@ -100,6 +102,7 @@
 | Source | Comments |
 | --- | --- |
 | [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) and a fixed heat-to-power ratio |
+| [9](#l9) | Fixed heat-to-power ratio and load range |
 
 ### Representation within oemof
 
@@ -130,3 +133,5 @@
 <a name="l7">[7]</a> A. Rieder, A. Christidis G. Tsatsaronis, Multi criteria dynamic design optimization of a small scale distributed energy system Energy , 2014, 74, 230 - 239
 
 <a name="l8">[8]</a> M. Hofmann, A. Christidis, J. Schneider, G. Tsatsaronis, Optimierung eines Energiesystems mit Kraft-Wärme-Kopplungsanlagen und Kurzzeit-Wärmespeichern - Der wirtschaftliche Betrieb eines Fernwärmenetzes VDI Expertenforum, 2012
+
+<a name="l9">[9]</a> Bernhard Wille-Haussmann, Thomas Erge, Christof Wittwer, Decentralised optimisation of cogeneration in virtual power plants, Solar Energy, Volume 84, Issue 4, April 2010, Pages 604-611, ISSN 0038-092X, http://dx.doi.org/10.1016/j.solener.2009.10.009
