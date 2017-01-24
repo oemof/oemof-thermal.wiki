@@ -91,7 +91,9 @@
 
 | Source | Comments |
 | --- | --- |
+| [1](#l1) | Detailed and specific description |
 | [2](#l2) | Detailed and specific description. Only available in German. |
+| [3](#l3) | Detailed and specific description |
 
 ### Representation within oemof
 
