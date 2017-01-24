@@ -4,14 +4,15 @@
 
 ### Literature on formulations
 
-#### Feed-flow temperature of network as a pre-processed parameter
+#### Simple load time series
 
 | Source | Comments |
 | --- | --- |
 | [1](#l1) | "Due to the dependency of the feed flow temperature on the ambient temperature and the implementation of a complete forecast for the ambient temperature, the temperature in the district heating network for every time interval is calculated during pre-processing for the entire planning period and thus is a parameter." |
 | [2](#l2) | Foundation of [1](#l1) that has been published in *Energy*. Far more detailed but only available in German. "Die Zeitreihen der Strompreise bestehen aus historischen Daten des Day-Ahead-Spotmarkts der Leipziger Strombörse EEX, während die Wärmenachfrage aus dem skalierten synthetischen Lastgang des Berliner Fernwärmenetzes der Vattenfall Europe Wärme AG und der Wahl einer maximal auftretenden Wärmelast von 600 MW und einer Jahreswärmearbeit von 1.674 GWh zusammengesetzt wurde. Mit Hilfe von Durchschnittswerten der Außentemperatur und einer typischen Heizkurve, die ab einer Außentemperatur von unter 12 °C eine Vorlauftemperatur von 120 °C, bei einer Außentemperatur von über 12 °C eine Vorlauftemperatur von 80 °C vorsieht und dazwischen linear verläuft, wird die Vorlauftemperatur für jeden Zeitschritt berechnet. Hierbei ist darauf zu achten, dass die Wärmelast und die aus Heizkurve und Außentemperatur resultierende Vorlauftemperatur im Hinblick auf Gl. 7 aufeinander abgestimmt sind."|
-| [3](#l3) | Not explained in detail but directly related to the ambient temperature | 
+| [3](#l3) | Not explained in detail but load directly related to the ambient temperature | 
 | [4](#l4) | Simple forecasting approach by including the ambient temperature and a "residual" social component
+| [9](#l9) | Classical thermal balance and load from simple forecasting approach |
 
 ### Representation within oemof
 
