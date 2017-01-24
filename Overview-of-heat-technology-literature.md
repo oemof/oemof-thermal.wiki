@@ -13,6 +13,7 @@
 | [3](#l3) | Not explained in detail but load directly related to the ambient temperature | 
 | [4](#l4) | Simple forecasting approach by including the ambient temperature and a "residual" social component
 | [9](#l9) | Classical thermal balance and load from simple forecasting approach |
+| [8](#l8) | "Die im Fernwärmenetz erforderliche Vorlauftemperatur ist abhängig von der Umgebungstemperatur". Vorlauf und Rücklauftemperatur sind bekannt und somit kann durch das Delta zusammen mit c_p und dem Sollwärmebedarf der benötigte Massenstrom berechnet werden. |
 
 ### Representation within oemof
 
