@@ -99,7 +99,7 @@
 
 | Source | Comments |
 | --- | --- |
-| [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) |
+| [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) and a fixed heat-to-power ratio |
 
 ### Representation within oemof
 
