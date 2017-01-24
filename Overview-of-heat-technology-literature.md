@@ -138,3 +138,6 @@
 <a name="l8">[8]</a> M. Hofmann, A. Christidis, J. Schneider, G. Tsatsaronis, Optimierung eines Energiesystems mit Kraft-Wärme-Kopplungsanlagen und Kurzzeit-Wärmespeichern - Der wirtschaftliche Betrieb eines Fernwärmenetzes VDI Expertenforum, 2012
 
 <a name="l9">[9]</a> Bernhard Wille-Haussmann, Thomas Erge, Christof Wittwer, Decentralised optimisation of cogeneration in virtual power plants, Solar Energy, Volume 84, Issue 4, April 2010, Pages 604-611, ISSN 0038-092X, http://dx.doi.org/10.1016/j.solener.2009.10.009
+
+<a name="l10">[10]</a> E. Gomez-Villalva, A. Ramos, "Optimal energy management of an industrial consumer in liberalized markets," in IEEE Transactions on Power Systems, vol. 18, no. 2, pp. 716-723, May 2003.
+doi: 10.1109/TPWRS.2003.811197
