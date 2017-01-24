@@ -126,3 +126,5 @@
 <a name="l5">[5]</a> Patrick Hochloff, Martin Braun, Optimizing biogas plants with excess power unit and storage capacity in electricity and control reserve markets, Biomass and Bioenergy, Volume 65, June 2014, Pages 125-135, ISSN 0961-9534, http://dx.doi.org/10.1016/j.biombioe.2013.12.012.
 
 <a name="l6">[6]</a> Erik Dotzauer, 2002, Simple model for prediction of loads in district-heating systems. Applied Energy 73(3):277-284. DOI: 10.1016/S0306-2619(02)00078-8
+
+<a name="l7">[7]</a> A. Rieder, A. Christidis G. Tsatsaronis, Multi criteria dynamic design optimization of a small scale distributed energy system Energy , 2014, 74, 230 - 239
