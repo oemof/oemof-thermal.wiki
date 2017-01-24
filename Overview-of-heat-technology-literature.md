@@ -128,3 +128,5 @@
 <a name="l6">[6]</a> Erik Dotzauer, 2002, Simple model for prediction of loads in district-heating systems. Applied Energy 73(3):277-284. DOI: 10.1016/S0306-2619(02)00078-8
 
 <a name="l7">[7]</a> A. Rieder, A. Christidis G. Tsatsaronis, Multi criteria dynamic design optimization of a small scale distributed energy system Energy , 2014, 74, 230 - 239
+
+<a name="l8">[8]</a> M. Hofmann, A. Christidis, J. Schneider, G. Tsatsaronis, Optimierung eines Energiesystems mit Kraft-Wärme-Kopplungsanlagen und Kurzzeit-Wärmespeichern - Der wirtschaftliche Betrieb eines Fernwärmenetzes VDI Expertenforum, 2012
