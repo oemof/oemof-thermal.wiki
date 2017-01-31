@@ -2,4 +2,4 @@ Welcome to the sandbox wiki!
 
 # oemof heat modelling
 
-[Overview of heat technologies](Overview-of-heat-technologies-literature)
+[Overview of heat technologies](Overview-of-heat-technology-literature)
