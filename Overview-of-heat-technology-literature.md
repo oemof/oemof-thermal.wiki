@@ -57,6 +57,7 @@
 | [3](#l3) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
 | [9](#l9) | Only load range without efficiency |
 | [10](#l10) | Load range with linear fuel consumption |
+| [7](#l7) | "The boiler is modeled by a constant thermal efficiency of 95%, coupling heat output and fuel consumption, and an  upper load limit to be optimized." |
 
 ### Literature on formulations
 
@@ -117,6 +118,7 @@
 | --- | --- |
 | [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) and a fixed heat-to-power ratio |
 | [9](#l9) | Fixed heat-to-power ratio and load range |
+| [7](#l7) | Fixed heat-to-power ratio and load range |
 
 ### Representation within oemof
 
