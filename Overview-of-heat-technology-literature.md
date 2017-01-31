@@ -32,6 +32,7 @@
 | [3](#l3) | Very simple and possibly not correct since the capacity is given through a heat storage volume V in MWh/h. It would normally refer to an amount of energy and this would imply that the heat exchangers can (un)fill the storage in one timestep. Is this realistic? |
 | [9](#l9) | Classical storage balance including losses per time increment |
 | [8](#l8) | Storage balance constant and filling level depending losses per time increment. Based on the feed mass flow but could be transferred to an exergetic approach. |
+| [7](#l8) | Modelled based on [8](#l8) |
 
 ### Representation within oemof
 
