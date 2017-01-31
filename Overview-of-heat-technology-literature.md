@@ -15,7 +15,7 @@
 | [9](#l9) | Classical thermal balance and load from simple forecasting approach |
 | [8](#l8) | "Die im Fernwärmenetz erforderliche Vorlauftemperatur ist abhängig von der Umgebungstemperatur". Vorlauf und Rücklauftemperatur sind bekannt und somit kann durch das Delta zusammen mit c_p und dem Sollwärmebedarf der benötigte Massenstrom berechnet werden. |
 
-### Component based
+#### Component based
 
 | Source | Comments |
 | --- | --- |
