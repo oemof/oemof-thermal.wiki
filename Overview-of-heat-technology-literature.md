@@ -130,6 +130,7 @@
 | Source | Comments |
 | --- | --- |
 | [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
+| [11](#l11) | Detailed and specific description as in [1](#l1) and [2](#l2) and one approach for a two segmented operation zone |
 
 ### Representation within oemof
 
