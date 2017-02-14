@@ -154,3 +154,5 @@
 
 <a name="l10">[10]</a> E. Gomez-Villalva, A. Ramos, "Optimal energy management of an industrial consumer in liberalized markets," in IEEE Transactions on Power Systems, vol. 18, no. 2, pp. 716-723, May 2003.
 doi: 10.1109/TPWRS.2003.811197
+
+<a name="l11">[11]</a>  Salgado, F. & Pedrero, P. Short-term operation planning on cogeneration systems: A survey. Journal: Electric Power Systems Research. University of Concepcion, Chile, 2007
