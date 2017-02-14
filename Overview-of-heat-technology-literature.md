@@ -104,10 +104,10 @@
 
 | Source | Comments |
 | --- | --- |
-| [1](#l1) | Detailed and specific description |
-| [2](#l2) | Detailed and specific description. Only available in German. |
-| [3](#l3) | Detailed and specific description |
-| [11](#l11) | Detailed and specific description as in [1](#l1) and [2](#l2) and one approach for a two segmented operation zone |
+| [1](#l1) | Operational PQ-region |
+| [2](#l2) | Operational PQ-region. Only available in German. |
+| [3](#l3) | Operational PQ-region |
+| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
 
 ### Representation within oemof
 
@@ -130,7 +130,7 @@
 | Source | Comments |
 | --- | --- |
 | [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-| [11](#l11) | Detailed and specific description as in [1](#l1) and [2](#l2) and one approach for a two segmented operation zone |
+| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
 
 ### Representation within oemof
 
