@@ -108,6 +108,8 @@
 | [2](#l2) | Operational PQ-region. Only available in German. |
 | [3](#l3) | Operational PQ-region |
 | [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and
+the most appropriate for gas turbine systems." |
 
 ### Representation within oemof
 
@@ -120,6 +122,8 @@
 | [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) and a fixed heat-to-power ratio |
 | [9](#l9) | Fixed heat-to-power ratio and load range |
 | [7](#l7) | Fixed heat-to-power ratio and load range |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and
+the most appropriate for gas turbine systems." |
 
 ### Representation within oemof
 
@@ -131,6 +135,8 @@
 | --- | --- |
 | [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 | [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and
+the most appropriate for gas turbine systems." |
 
 ### Representation within oemof
 
@@ -157,4 +163,6 @@
 <a name="l10">[10]</a> E. Gomez-Villalva, A. Ramos, "Optimal energy management of an industrial consumer in liberalized markets," in IEEE Transactions on Power Systems, vol. 18, no. 2, pp. 716-723, May 2003.
 doi: 10.1109/TPWRS.2003.811197
 
-<a name="l11">[11]</a>  Salgado, F. & Pedrero, P. Short-term operation planning on cogeneration systems: A survey. Journal: Electric Power Systems Research. University of Concepcion, Chile, 2007
+<a name="l11">[11]</a> Salgado, F. & Pedrero, P. Short-term operation planning on cogeneration systems: A survey. Journal: Electric Power Systems Research. University of Concepcion, Chile, 2007
+
+<a name="l12">[12]</a> Algie, C. & Wong, K. P. A test system for combined heat and power economic dispatch problems 2004 IEEE International Conference on Electric Utility Deregulation, Restructuring and Power Technologies. Proceedings, 2004, 1, 96-101 Vol.1
