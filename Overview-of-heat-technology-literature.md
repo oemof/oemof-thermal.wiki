@@ -107,7 +107,7 @@
 | [1](#l1) | Detailed and specific description |
 | [2](#l2) | Detailed and specific description. Only available in German. |
 | [3](#l3) | Detailed and specific description |
-| [11](#l11) | Detailed and specific description as in [1](#l1) and [2](#l2) and two segmented operation zone |
+| [11](#l11) | Detailed and specific description as in [1](#l1) and [2](#l2) and one approach for a two segmented operation zone |
 
 ### Representation within oemof
 
