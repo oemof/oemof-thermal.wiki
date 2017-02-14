@@ -107,8 +107,8 @@
 | [1](#l1) | Operational PQ-region |
 | [2](#l2) | Operational PQ-region. Only available in German. |
 | [3](#l3) | Operational PQ-region |
-| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
-| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems." |
+| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone. "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems. Also, it is indicated that the feasible two-segment model does not offer considerable advantages compared to the feasible simple one." |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). |
 
 ### Representation within oemof
 
@@ -121,7 +121,8 @@
 | [5](#l5) | Simple approach with a semi-continous power variable (P_el=P_min*y+P_part) and a similar formulation for the linear fuel consumption/costs (one segment linearisation) and a fixed heat-to-power ratio |
 | [9](#l9) | Fixed heat-to-power ratio and load range |
 | [7](#l7) | Fixed heat-to-power ratio and load range |
-| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems." |
+| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone. "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems. Also, it is indicated that the feasible two-segment model does not offer considerable advantages compared to the feasible simple one." |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). |
 
 ### Representation within oemof
 
@@ -132,8 +133,8 @@
 | Source | Comments |
 | --- | --- |
 | [3](#l3) | Via power a to heat ration with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
-| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone |
-| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems." |
+| [11](#l11) | Operational PQ-region as in [1](#l1) and [2](#l2) and one approach for a two segmented operational zone. "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems. Also, it is indicated that the feasible two-segment model does not offer considerable advantages compared to the feasible simple one." |
+| [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). |
 
 ### Representation within oemof
 
