@@ -83,6 +83,10 @@
 
 ### Literature on formulations
 
+| Source | Comments |
+| --- | --- |
+| [13](#l13) | "There are situations where the convexity of a power plant cannot be assumed. If the marginal efficiency of the power plant is an increasing function of p or q, this results in a non-convex characteristic. It is also possible that the operating area in the (p, q) plane is non-convex. These situations are common with advanced production techniques, such as in backpressure plants with condensing and auxiliary cooling options, in gas turbines, and in combined gas and steam cycles." |
+
 ### Representation within oemof
 
 ## Back-pressure turbines
@@ -164,3 +168,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l11">[11]</a> Salgado, F. & Pedrero, P. Short-term operation planning on cogeneration systems: A survey. Journal: Electric Power Systems Research. University of Concepcion, Chile, 2007
 
 <a name="l12">[12]</a> Algie, C. & Wong, K. P. A test system for combined heat and power economic dispatch problems 2004 IEEE International Conference on Electric Utility Deregulation, Restructuring and Power Technologies. Proceedings, 2004, 1, 96-101 Vol.1
+
+<a name="l13">[13]</a> Makkonen, S. & Lahdelma, R. Non-convex power plant modelling in energy optimisation European Journal of Operational Research, 2006, 171
