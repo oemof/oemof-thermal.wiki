@@ -171,3 +171,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l12">[12]</a> Algie, C. & Wong, K. P. A test system for combined heat and power economic dispatch problems 2004 IEEE International Conference on Electric Utility Deregulation, Restructuring and Power Technologies. Proceedings, 2004, 1, 96-101 Vol.1
 
 <a name="l13">[13]</a> Makkonen, S. & Lahdelma, R. Non-convex power plant modelling in energy optimisation European Journal of Operational Research, 2006, 171
+
+<a name="l14">[14]</a> Mollenhauer, E.; Christidis, A. & Tsatsaronis, G. Evaluation of an energy- and exergy-based generic modeling approach of combined heat and power plants International Journal of Energy and Environmental Engineering, 2016, 7, 167-176
