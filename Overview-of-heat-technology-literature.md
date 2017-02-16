@@ -86,6 +86,7 @@
 | Source | Comments |
 | --- | --- |
 | [13](#l13) | "There are situations where the convexity of a power plant cannot be assumed. If the marginal efficiency of the power plant is an increasing function of p or q, this results in a non-convex characteristic. It is also possible that the operating area in the (p, q) plane is non-convex. These situations are common with advanced production techniques, such as in backpressure plants with condensing and auxiliary cooling options, in gas turbines, and in combined gas and steam cycles." |
+| [14](#l14) | Generic modelling approach for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
 
 ### Representation within oemof
 
@@ -99,6 +100,7 @@
 | [3](#l3) | Via fixed power a to heat ratio with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 | [4](#l4) | Via fixed power a to heat ratio with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 | [8](#l8) | Via fixed power a to heat ratio with costs linearly depending on the power and heat production |
+| [14](#l14) | Generic modelling approach for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
 
 ### Representation within oemof
 
@@ -113,6 +115,7 @@
 | [3](#l3) | Operational one segment PQ-region |
 | [11](#l11) | Operational one segment PQ-region as in [1](#l1) and [2](#l2) and two segment PQ-region: "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems. Also, it is indicated that the feasible two-segment model does not offer considerable advantages compared to the feasible simple one." Additional approach with PQ-region based on min/max power to heat ratio. |
 | [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). |
+| [14](#l14) | Generic modelling approach for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
 
 ### Representation within oemof
 
