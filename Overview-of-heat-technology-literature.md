@@ -58,6 +58,7 @@
 | [9](#l9) | Only load range without efficiency |
 | [10](#l10) | Load range with linear fuel consumption |
 | [7](#l7) | "The boiler is modeled by a constant thermal efficiency of 95%, coupling heat output and fuel consumption, and an  upper load limit to be optimized." |
+| [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 
 ### Literature on formulations
 
@@ -101,6 +102,7 @@
 | [4](#l4) | Via fixed power a to heat ratio with fuel dependend operational costs P_t * C_fuel and costs at P_min if turned on |
 | [8](#l8) | Via fixed power a to heat ratio with costs linearly depending on the power and heat production |
 | [14](#l14) | Generic modelling approach for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
+| [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 
 ### Representation within oemof
 
@@ -116,6 +118,7 @@
 | [11](#l11) | Operational one segment PQ-region as in [1](#l1) and [2](#l2) and two segment PQ-region: "[...] it is mentioned that the irregular quadrilateral shape is suitable for modeling any cogeneration system, and the most appropriate for gas turbine systems. Also, it is indicated that the feasible two-segment model does not offer considerable advantages compared to the feasible simple one." Additional approach with PQ-region based on min/max power to heat ratio. |
 | [12](#l12) | Operational PQ-region as in [1](#l1),[2](#l2) and [11](#l11). |
 | [14](#l14) | Generic modelling approach for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
+| [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 
 ### Representation within oemof
 
@@ -176,3 +179,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l13">[13]</a> Makkonen, S. & Lahdelma, R. Non-convex power plant modelling in energy optimisation European Journal of Operational Research, 2006, 171
 
 <a name="l14">[14]</a> Mollenhauer, E.; Christidis, A. & Tsatsaronis, G. Evaluation of an energy- and exergy-based generic modeling approach of combined heat and power plants International Journal of Energy and Environmental Engineering, 2016, 7, 167-176
+
+<a name="l15">[15]</a> Dvorak, M. & Havel, P. Combined heat and power production planning under liberalized market conditions. Journal: Applied Thermal Engineering. Czech Technical University in Prague, 2012
