@@ -1,3 +1,11 @@
+# General questions
+
+How do deal with
+* non-linear fuel consumption (=costs)?
+* minimum up- and downtimes?
+* load gradients?
+
+
 # Heat load
 
 ## District heating networks
