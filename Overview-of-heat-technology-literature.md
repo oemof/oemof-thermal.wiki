@@ -5,6 +5,7 @@ How do deal with
 * minimum up- and downtimes?
 * load gradients?
 
+If the goal is to compare technologies some characteristics might be omitted if they are the same for all technologies..
 
 # Heat load
 
