@@ -133,7 +133,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 | [16](#l16) | Operational one segment PQ-region |
 | [17](#l17) | Similar as back-pressure turbines via PQ-region |
-| [19](#l19) | Operational one segment PQ-region |
+| [19](#l19) | Operational one segment PQ-region: "With this type of formulation, it is possible to include more than one unit type using in the same set of equations. In the case of a back-pressure CHP-plant, b can be fixed to 0. Similar, in the case of a separate electricity production plant, the electricity efficiency and total efficiency are equal, while b is fixed to 0." |
 
 
 ### Representation within oemof
