@@ -114,6 +114,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [14](#l14) | Generic modelling approach with operational PQ-region for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 | [16](#l16) | Operational one segment PQ-region |
+| [19](#l19) | Operational one segment PQ-region |
 
 ### Representation within oemof
 
@@ -132,6 +133,8 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 | [16](#l16) | Operational one segment PQ-region |
 | [17](#l17) | Similar as back-pressure turbines via PQ-region |
+| [19](#l19) | Operational one segment PQ-region |
+
 
 ### Representation within oemof
 
@@ -203,3 +206,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l17">[17]</a> Thorin, E.; Brand, H. & Weber, C. Long-term optimization of cogeneration systems in a competitive market environment. Journal: Applied Energy Department of Public Technology, Mï¿½lardalen University, Sweden / Institute of Energy Economics and the Rational Use of Energy, University of Stuttgart, Germany, 2005
 
 <a name="l18">[18]</a> Short, M.; Dawood, M.; Crosbie, T. & Dawood, N. Compact LP/MILP models for Decentralized Co-generation Plant Optimization Proceedings of SusTEM 2015, Newcastle, UK, Technology Futures Institute, Teesside University, 2015
+
+<a name="l19">[19]</a> Ommen, T.; Brix Markussen, W. & Elmegaard, B. Comparison of linear, mixed integer and non-linear programming methods in energy system dispatch modelling. Journal: Energy. Technical University of Denmark, 2014
