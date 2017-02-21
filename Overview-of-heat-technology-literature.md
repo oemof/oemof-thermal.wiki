@@ -114,7 +114,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [14](#l14) | Generic modelling approach with operational PQ-region for steam power plants (back-pressure and extraction) and combined cycle power plants based on a few plant characteristics. Comparison to dynamic modelling and discussion of shortcomings. Detailed explanation for different plant setups! |
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 | [16](#l16) | Operational one segment PQ-region |
-| [19](#l19) | Operational one segment PQ-region |
+| [19](#l19) | Operational one segment PQ-region: "With this type of formulation, it is possible to include more than one unit type using in the same set of equations. In the case of a back-pressure CHP-plant, b can be fixed to 0. Similar, in the case of a separate electricity production plant, the electricity efficiency and total efficiency are equal, while b is fixed to 0." |
 
 ### Representation within oemof
 
