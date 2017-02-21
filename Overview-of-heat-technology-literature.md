@@ -86,6 +86,10 @@ If the goal is to compare technologies some characteristics might be omitted if 
 
 ### Literature on formulations
 
+| Source | Comments |
+| --- | --- |
+| [19](#l19) | Via COP as presented in [20](#l20): "The working domains of a model of a compression heat pump using different fluids and a model of a compression-absorption heat pump using water-ammonia mixtures are defined, plotted and discussed. These domains are defined by means of limiting values for their electrical coefficient of performance, volumetric heating capacity, and low and high pressure." |
+
 ### Representation within oemof
 
 # Combined heat and power plants
@@ -208,3 +212,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l18">[18]</a> Short, M.; Dawood, M.; Crosbie, T. & Dawood, N. Compact LP/MILP models for Decentralized Co-generation Plant Optimization Proceedings of SusTEM 2015, Newcastle, UK, Technology Futures Institute, Teesside University, 2015
 
 <a name="l19">[19]</a> Ommen, T.; Brix Markussen, W. & Elmegaard, B. Comparison of linear, mixed integer and non-linear programming methods in energy system dispatch modelling. Journal: Energy. Technical University of Denmark, 2014
+
+<a name="l20">[20]</a> Brunin, O.; Feidt, M. & Hivet, B. Comparison of the working domains of some compression heat pumps and a compression-absorption heat pump International Journal of Refrigeration, 1997, 20, 308 - 318
