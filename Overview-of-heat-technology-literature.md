@@ -48,6 +48,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [9](#l9) | Classical storage balance including losses per time increment |
 | [8](#l8) | Storage balance with mass flows and temperatures, filling level depending losses per time increment. Approach is based on the feed mass flow but could be transferred to an exergetic approach. |
 | [7](#l8) | Modelling based on [8](#l8) |
+| [18](#l18) | Simple "generic" storage equation as in [4](#l4) that is often used for electrical storages |
 
 ### Representation within oemof
 
@@ -200,3 +201,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l16">[16]</a> Dimoulkas, I. District heating system operation in power systems with high share of wind power Not published yet, 2017
 
 <a name="l17">[17]</a> Thorin, E.; Brand, H. & Weber, C. Long-term optimization of cogeneration systems in a competitive market environment. Journal: Applied Energy Department of Public Technology, Mï¿½lardalen University, Sweden / Institute of Energy Economics and the Rational Use of Energy, University of Stuttgart, Germany, 2005
+
+<a name="l18">[18]</a> Short, M.; Dawood, M.; Crosbie, T. & Dawood, N. Compact LP/MILP models for Decentralized Co-generation Plant Optimization Proceedings of SusTEM 2015, Newcastle, UK, Technology Futures Institute, Teesside University, 2015
