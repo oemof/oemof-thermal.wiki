@@ -12,6 +12,10 @@ If the goal is to compare technologies some characteristics might be omitted if 
 
 ## Load gradients
 
+| Source | Comments |
+| --- | --- |
+| [4](#l4) | Shows general formulation for different plant types |
+
 # Heat load
 
 ## District heating networks
