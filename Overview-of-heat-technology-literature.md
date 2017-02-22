@@ -1,11 +1,16 @@
 # General questions
 
-How do deal with
-* non-linear fuel consumption (=costs)?
-* minimum up- and downtimes?
-* load gradients?
-
 If the goal is to compare technologies some characteristics might be omitted if they are the same for all technologies..
+
+## Non-linear fuel consumption (=costs)
+
+## Minimum up- and downtimes
+
+| Source | Comments |
+| --- | --- |
+| [21](#l21) | "As transient operational conditions are critical for short operating periods, and technical considerations suggest for real-world operation to minimise the number of unit starts and stops, a constraint is furthermore introduced by which a unit (excluding boiler and thermal storages) is only allowed to operate at full capacity or not at all within each hour of operation. Under this constraint it is assumed that the use of steady-state operational parameters, such as constant conversion efficiencies, is reasonable." |
+
+## Load gradients
 
 # Heat load
 
