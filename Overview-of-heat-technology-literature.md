@@ -98,6 +98,8 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | Source | Comments |
 | --- | --- |
 | [19](#l19) | Via COP as presented in [20](#l20): "The working domains of a model of a compression heat pump using different fluids and a model of a compression-absorption heat pump using water-ammonia mixtures are defined, plotted and discussed. These domains are defined by means of limiting values for their electrical coefficient of performance, volumetric heating capacity, and low and high pressure." |
+| [22](#l22) | "Um den benötigten Strombedarf der Wärmepumpen vorhersagen zu können, muss die Leistungszahl bestimmt werden, mit der Strom in Wärme umgewandelt wird. Da die Leistungszahl abhängig von der variablen Wärmequellen- und Wärmesenkentemperatur ist, wird diese zunächst
+für jede Stunde des Jahres berechnet. Verschiedene Wärmequellen können im Modell durch Vorgabe des jeweiligen Temperaturverlaufs berücksichtigt werden. Zudem können die Wärmepumpen monovalent oder monoenergetisch, d.h. mit Heizungsunterstützung durch den selben Energieträger, betrieben werden." |
 
 ### Representation within oemof
 
