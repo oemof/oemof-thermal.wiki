@@ -225,3 +225,5 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l20">[20]</a> Brunin, O.; Feidt, M. & Hivet, B. Comparison of the working domains of some compression heat pumps and a compression-absorption heat pump International Journal of Refrigeration, 1997, 20, 308 - 318
 
 <a name="l21">[21]</a> Blarke, M. B. & Dotzauer, E. Intermittency-friendly and high-efficiency cogeneration: Operational optimisation of cogeneration with compression heat pump, flue gas heat recovery, and intermediate cold storage Energy , 2011, 36, 6867 - 6878
+
+<a name="l22">[22]</a> Pützschler, Marena. Auswirkungen des Ausbaus von Wärmepumpen auf ein regionales Energieversorgungssystem. Bachelorthesis. Hochschule für Technik und Wirtschaft, Berlin, 2014
