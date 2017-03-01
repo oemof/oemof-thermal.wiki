@@ -246,3 +246,5 @@ doi: 10.1109/PESGM.2015.7285962
 <a name="l24">[24]</a> Aldo Bischi, Leonardo Taccari, Emanuele Martelli, Edoardo Amaldi, Giampaolo Manzolini, Paolo Silva, Stefano Campanari, Ennio Macchi, A detailed MILP optimization model for combined cooling, heat and power system operation planning, Energy, Volume 74, 1 September 2014, Pages 12-26, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2014.02.042.
 
 <a name="l25">[25]</a> Pierluigi Mancarella, Cogeneration systems with electric heat pumps: Energy-shifting properties and equivalent plant modelling, Energy Conversion and Management, Volume 50, Issue 8, August 2009, Pages 1991-1999, ISSN 0196-8904, http://dx.doi.org/10.1016/j.enconman.2009.04.010.
+
+<a name="l26">[26]</a> Bjarne Bach, Jesper Werling, Torben Ommen, Marie Münster, Juan M. Morales, Brian Elmegaard, Integration of large-scale heat pumps in the district heating systems of Greater Copenhagen, Energy, Volume 107, 15 July 2016, Pages 321-334, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2016.04.029.
