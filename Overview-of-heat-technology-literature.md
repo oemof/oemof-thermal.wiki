@@ -110,6 +110,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constant
 | [16](#l16) | Pre-calculated COP and min/max Q_out using binary variables |
 | [24](#l24) | MILP representation with performance curves approximated using piecewise linear functions |
 | [25](#l25) | Constant COP that is varied in calculation. Paper is not focused on optimization but on a general modelling approach for heat pumps in combination with CHP systems. "For the sake of simplicity, it is assumed that the EHP COP is independent of a Q , although in general it might change in dependence on the energy input according to off-design characteristics relevant to the specific machine [32]. However, this approximation does not affect the general validity of the models developed above, and more detailed studies could be run for specific cases." |
+| [26](#l26) | Pre-calculated COP: "We have further developed a more detailed description of heat pumps in the Balmorel model that capture the variation in COP over time. Equations (1) and (2) present the fuel consumption rate equations utilised in Balmorel. The addition to the standard Balmorel model, is that we use generation efficiencies, h , that depend on the network and ambient temperatures and thus vary over time, h g,t ." |
 
 ### Representation within oemof
 
