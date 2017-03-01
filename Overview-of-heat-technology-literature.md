@@ -2,7 +2,7 @@
 
 If the goal is to compare technologies some characteristics might be omitted if they are the same for all technologies..
 
-TODOS: build "kind of modelling categories" grouped by technology e.g. "constand efficiency, varying efficiency, ..." if literature review is finished!
+TODOS: build "kind of modelling categories" grouped by technology e.g. "constant efficiency, varying efficiency, ..." if literature review is finished!
 
 ## Non-linear fuel consumption (=costs)
 
