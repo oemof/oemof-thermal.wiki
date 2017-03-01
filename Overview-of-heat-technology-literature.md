@@ -108,7 +108,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constand
 | [22](#l22) | "Um den benötigten Strombedarf der Wärmepumpen vorhersagen zu können, muss die Leistungszahl bestimmt werden, mit der Strom in Wärme umgewandelt wird. Da die Leistungszahl abhängig von der variablen Wärmequellen- und Wärmesenkentemperatur ist, wird diese zunächst für jede Stunde des Jahres berechnet. Verschiedene Wärmequellen können im Modell durch Vorgabe des jeweiligen Temperaturverlaufs berücksichtigt werden. Zudem können die Wärmepumpen monovalent oder monoenergetisch, d.h. mit Heizungsunterstützung durch den selben Energieträger, betrieben werden." |
 | [21](#l21) | Pre-calculated COP: "The fuel-to-energy conversion factors in Eq. (3) will use the HP unit’s COP." |
 | [16](#l16) | Pre-calculated COP and min/max Q_out using binary variables |
-
+| [24](#l24) | MILP representation with performance curves approximated using piecewise linear functions |
 
 ### Representation within oemof
 
@@ -239,5 +239,7 @@ doi: 10.1109/TPWRS.2003.811197
 
 <a name="l22">[22]</a> Pützschler, Marena. Auswirkungen des Ausbaus von Wärmepumpen auf ein regionales Energieversorgungssystem. Bachelorthesis. Hochschule für Technik und Wirtschaft, Berlin, 2014
 
-<a name="l22">[23]</a> I. Dimoulkas and M. Amelin, "Probabilistic day-ahead CHP operation scheduling," 2015 IEEE Power & Energy Society General Meeting, Denver, CO, 2015, pp. 1-5.
+<a name="l23">[23]</a> I. Dimoulkas and M. Amelin, "Probabilistic day-ahead CHP operation scheduling," 2015 IEEE Power & Energy Society General Meeting, Denver, CO, 2015, pp. 1-5.
 doi: 10.1109/PESGM.2015.7285962
+
+<a name="l24">[24]</a> Aldo Bischi, Leonardo Taccari, Emanuele Martelli, Edoardo Amaldi, Giampaolo Manzolini, Paolo Silva, Stefano Campanari, Ennio Macchi, A detailed MILP optimization model for combined cooling, heat and power system operation planning, Energy, Volume 74, 1 September 2014, Pages 12-26, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2014.02.042.
