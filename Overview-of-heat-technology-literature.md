@@ -59,6 +59,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [7](#l8) | Modelling based on [8](#l8) |
 | [18](#l18) | Simple "generic" storage equation as in [4](#l4) that is often used for electrical storages |
 | [21](#l21) | "Sh is equal to the storage content in the previous time interval minus the storage loss Slh plus net production to the storage where the empty storage loss rate sleh is added to the differential storage loss rate sldh multiplied by the filled share of the storage. The differential storage loss rate is the full storage loss rate minus the empty storage loss rate." |
+| [16](#l16) | Simple balance: "The heat content of the accumulator is restricted up by the capacity of the accumulator and down by a limit that is applied for safety reasons (23). Furthermore there is an upper limit of the heat that flows into and out of the accumulator (24)." |
 
 ### Representation within oemof
 
@@ -79,6 +80,7 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [10](#l10) | Load range with linear fuel consumption |
 | [7](#l7) | "The boiler is modeled by a constant thermal efficiency of 95%, coupling heat output and fuel consumption, and an  upper load limit to be optimized." |
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
+| [16](#l16) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
 
 ### Literature on formulations
 
@@ -101,6 +103,8 @@ If the goal is to compare technologies some characteristics might be omitted if 
 | [19](#l19) | Via COP as presented in [20](#l20): "The working domains of a model of a compression heat pump using different fluids and a model of a compression-absorption heat pump using water-ammonia mixtures are defined, plotted and discussed. These domains are defined by means of limiting values for their electrical coefficient of performance, volumetric heating capacity, and low and high pressure." |
 | [22](#l22) | "Um den benötigten Strombedarf der Wärmepumpen vorhersagen zu können, muss die Leistungszahl bestimmt werden, mit der Strom in Wärme umgewandelt wird. Da die Leistungszahl abhängig von der variablen Wärmequellen- und Wärmesenkentemperatur ist, wird diese zunächst für jede Stunde des Jahres berechnet. Verschiedene Wärmequellen können im Modell durch Vorgabe des jeweiligen Temperaturverlaufs berücksichtigt werden. Zudem können die Wärmepumpen monovalent oder monoenergetisch, d.h. mit Heizungsunterstützung durch den selben Energieträger, betrieben werden." |
 | [21](#l21) | Pre-calculated COP: "The fuel-to-energy conversion factors in Eq. (3) will use the HP unit’s COP." |
+| [16](#l16) | Pre-calculated COP and min/max Q_out using binary variables |
+
 
 ### Representation within oemof
 
