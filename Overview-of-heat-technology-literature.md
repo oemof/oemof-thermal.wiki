@@ -109,6 +109,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constand
 | [21](#l21) | Pre-calculated COP: "The fuel-to-energy conversion factors in Eq. (3) will use the HP unit’s COP." |
 | [16](#l16) | Pre-calculated COP and min/max Q_out using binary variables |
 | [24](#l24) | MILP representation with performance curves approximated using piecewise linear functions |
+| [25](#l25) | Constant COP that is varied in calculation. Paper is not focused on optimization but on a general modelling approach for heat pumps in combination with CHP systems |
 
 ### Representation within oemof
 
@@ -243,3 +244,5 @@ doi: 10.1109/TPWRS.2003.811197
 doi: 10.1109/PESGM.2015.7285962
 
 <a name="l24">[24]</a> Aldo Bischi, Leonardo Taccari, Emanuele Martelli, Edoardo Amaldi, Giampaolo Manzolini, Paolo Silva, Stefano Campanari, Ennio Macchi, A detailed MILP optimization model for combined cooling, heat and power system operation planning, Energy, Volume 74, 1 September 2014, Pages 12-26, ISSN 0360-5442, http://dx.doi.org/10.1016/j.energy.2014.02.042.
+
+<a name="l25">[25]</a> Pierluigi Mancarella, Cogeneration systems with electric heat pumps: Energy-shifting properties and equivalent plant modelling, Energy Conversion and Management, Volume 50, Issue 8, August 2009, Pages 1991-1999, ISSN 0196-8904, http://dx.doi.org/10.1016/j.enconman.2009.04.010.
