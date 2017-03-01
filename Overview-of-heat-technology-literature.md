@@ -109,7 +109,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constand
 | [21](#l21) | Pre-calculated COP: "The fuel-to-energy conversion factors in Eq. (3) will use the HP unit’s COP." |
 | [16](#l16) | Pre-calculated COP and min/max Q_out using binary variables |
 | [24](#l24) | MILP representation with performance curves approximated using piecewise linear functions |
-| [25](#l25) | Constant COP that is varied in calculation. Paper is not focused on optimization but on a general modelling approach for heat pumps in combination with CHP systems |
+| [25](#l25) | Constant COP that is varied in calculation. Paper is not focused on optimization but on a general modelling approach for heat pumps in combination with CHP systems. "For the sake of simplicity, it is assumed that the EHP COP is independent of a Q , although in general it might change in dependence on the energy input according to off-design characteristics relevant to the specific machine [32]. However, this approximation does not affect the general validity of the models developed above, and more detailed studies could be run for specific cases." |
 
 ### Representation within oemof
 
