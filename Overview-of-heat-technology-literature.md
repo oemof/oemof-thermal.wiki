@@ -62,6 +62,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constand
 | [18](#l18) | Simple "generic" storage equation as in [4](#l4) that is often used for electrical storages |
 | [21](#l21) | "Sh is equal to the storage content in the previous time interval minus the storage loss Slh plus net production to the storage where the empty storage loss rate sleh is added to the differential storage loss rate sldh multiplied by the filled share of the storage. The differential storage loss rate is the full storage loss rate minus the empty storage loss rate." |
 | [16](#l16) | Simple balance: "The heat content of the accumulator is restricted up by the capacity of the accumulator and down by a limit that is applied for safety reasons (23). Furthermore there is an upper limit of the heat that flows into and out of the accumulator (24)." |
+| [23](#l23) | Simple balance as in [16](#l16) |
 
 ### Representation within oemof
 
@@ -83,6 +84,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constand
 | [7](#l7) | "The boiler is modeled by a constant thermal efficiency of 95%, coupling heat output and fuel consumption, and an  upper load limit to be optimized." |
 | [15](#l15) | Detailed modelling based on mass flows with non-linear piecewise approximated fuel consumption |
 | [16](#l16) | Simple approach Q_boiler=Q_fuel/eta_boiler with an operating range based on binary operational variables |
+| [23](#l23) | Simple approach as in [16](#l16) |
 
 ### Literature on formulations
 
@@ -236,3 +238,6 @@ doi: 10.1109/TPWRS.2003.811197
 <a name="l21">[21]</a> Blarke, M. B. & Dotzauer, E. Intermittency-friendly and high-efficiency cogeneration: Operational optimisation of cogeneration with compression heat pump, flue gas heat recovery, and intermediate cold storage Energy , 2011, 36, 6867 - 6878
 
 <a name="l22">[22]</a> Pützschler, Marena. Auswirkungen des Ausbaus von Wärmepumpen auf ein regionales Energieversorgungssystem. Bachelorthesis. Hochschule für Technik und Wirtschaft, Berlin, 2014
+
+<a name="l22">[23]</a> I. Dimoulkas and M. Amelin, "Probabilistic day-ahead CHP operation scheduling," 2015 IEEE Power & Energy Society General Meeting, Denver, CO, 2015, pp. 1-5.
+doi: 10.1109/PESGM.2015.7285962
