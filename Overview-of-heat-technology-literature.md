@@ -22,6 +22,7 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constant
 
 | Source | Comments |
 | --- | --- |
+| [2](#l2) | General formulation and assumptions for extraction and back-pressure turbines |
 | [4](#l4) | Shows general formulation for different plant types |
 
 # Heat load
