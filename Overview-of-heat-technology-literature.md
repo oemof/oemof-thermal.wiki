@@ -73,12 +73,6 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constant
 
 ### Representation within oemof
 
-## Downhole heat exchanger heat storages
-
-### Literature on formulations
-
-### Representation within oemof
-
 # Peak load
 
 ## Boilers
