@@ -8,8 +8,8 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constant
 
 | Source | Comments |
 | --- | --- |
-| <a name="l11">[11]</a> | Literature survey shows approaches of piecewise linear (PWL) formulations for different power plants |
-| <a name="l4">[4]</a> | MILP compromise between accuracy and runtime. A constant fuel block occurs if the unit is turned on to minimum load and a linear part increases fuel consumption between min and max load: "Eine elegante Methode unterteilt den Brennstoffeinsatz in einen leistungsunabhängigen Grundumsatz und einen leistungsbezogenen Anteil /IFE 03 05/. Bei steigender Leistung schwindet der spezifische Einfluss des Grundumsatzes" |
+| [11](#l11) | Literature survey shows approaches of piecewise linear (PWL) formulations for different power plants |
+| [4](#l4) | MILP compromise between accuracy and runtime. A constant fuel block occurs if the unit is turned on to minimum load and a linear part increases fuel consumption between min and max load: "Eine elegante Methode unterteilt den Brennstoffeinsatz in einen leistungsunabhängigen Grundumsatz und einen leistungsbezogenen Anteil /IFE 03 05/. Bei steigender Leistung schwindet der spezifische Einfluss des Grundumsatzes" |
 
 ## Minimum up- and downtimes
 
