@@ -95,7 +95,11 @@ TODOS: build "kind of modelling categories" grouped by technology e.g. "constant
 
 ## Heating rods
 
+According to different people I have talked to, (electrical) heating rods can be represented like peak load boilers with a constant efficiency and an optional load range. 
+
 ### Literature on formulations
+
+Not literature found! It might be interesting to get some characteristics from the Stadtwerke Flensburg or other industry partners and have a look at it. This might add some value to publications if it differs from the simple approach described above.
 
 ### Representation within oemof
 
